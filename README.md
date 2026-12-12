@@ -278,3 +278,5 @@ Image .jpeg
 
 [Google Dorking](https://drive.google.com/file/d/1ij6bLESyn-of9WO_fCGVqSMDuUmOA_Du/view?usp=drivesdk) 
 
+- [UserSearch.com](https://usersearch.com/) - Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid.
+
